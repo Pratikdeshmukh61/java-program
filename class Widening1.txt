@@ -1,0 +1,14 @@
+class Widening1
+{
+    public static void main(String[] args)
+    {
+     
+    double d1=100;
+    System.out.println(d1);
+ 
+   float f1=d1;
+   System.out.println(f1);
+
+
+   }
+}
